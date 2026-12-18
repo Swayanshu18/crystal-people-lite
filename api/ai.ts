@@ -1,5 +1,5 @@
 // Vercel Edge Function: POST /api/ai  (GET returns whether AI is configured)
-import { handleAiHttp } from '../server/ai';
+import { handleAiHttp } from '../server/ai.js';
 
 export const config = { runtime: 'edge' };
 

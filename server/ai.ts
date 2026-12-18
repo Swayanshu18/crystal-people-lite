@@ -10,7 +10,7 @@ import {
   type DigestRequest,
   type DigestResponse,
   type Dimension,
-} from '../shared/types';
+} from '../shared/types.js';
 
 export interface AiEnv {
   AI_API_KEY?: string;

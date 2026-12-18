@@ -2,6 +2,7 @@
 
 Monthly performance check-ins for a team of 20. Managers score each person 1–5 on **Output Quality**, **Attendance** and **Teamwork** and write a comment; employees see their history as a timeline. AI is used in two places: a **review coach** for managers and a **growth summary** for employees.
 
+- **Live:** https://crystal-people-lite-ebon.vercel.app
 - **Stack:** React 19 + Vite + TypeScript · Supabase (Postgres) · any free OpenAI-compatible AI API (Groq by default) · Vercel (static site + one Edge Function)
 - **Docs:** [one-page technical document](docs/TECHNICAL.md) · [why AI is used this way](docs/AI_NOTE.md)
 
