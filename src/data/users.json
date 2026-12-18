@@ -1,0 +1,26 @@
+{
+  "password": "crystal123",
+  "manager": { "id": "m01", "name": "Ananya Sharma", "role": "Engineering Manager" },
+  "employees": [
+    { "id": "e01", "name": "Rohan Mehta", "role": "Senior Software Engineer" },
+    { "id": "e02", "name": "Priya Nair", "role": "Software Engineer" },
+    { "id": "e03", "name": "Arjun Das", "role": "Software Engineer" },
+    { "id": "e04", "name": "Sneha Kulkarni", "role": "QA Analyst" },
+    { "id": "e05", "name": "Vikram Singh", "role": "DevOps Engineer" },
+    { "id": "e06", "name": "Meera Pillai", "role": "Product Designer" },
+    { "id": "e07", "name": "Karan Malhotra", "role": "Data Analyst" },
+    { "id": "e08", "name": "Aisha Khan", "role": "Software Engineer" },
+    { "id": "e09", "name": "Siddharth Rao", "role": "Frontend Engineer" },
+    { "id": "e10", "name": "Neha Joshi", "role": "Support Specialist" },
+    { "id": "e11", "name": "Rahul Verma", "role": "Backend Engineer" },
+    { "id": "e12", "name": "Divya Menon", "role": "QA Analyst" },
+    { "id": "e13", "name": "Aditya Patel", "role": "Software Engineer" },
+    { "id": "e14", "name": "Ishita Banerjee", "role": "Data Analyst" },
+    { "id": "e15", "name": "Farhan Sheikh", "role": "Mobile Engineer" },
+    { "id": "e16", "name": "Kavya Reddy", "role": "Product Designer" },
+    { "id": "e17", "name": "Manish Gupta", "role": "Support Specialist" },
+    { "id": "e18", "name": "Tanvi Shah", "role": "Frontend Engineer" },
+    { "id": "e19", "name": "Nikhil Chauhan", "role": "Junior Software Engineer" },
+    { "id": "e20", "name": "Pooja Saxena", "role": "Junior QA Analyst" }
+  ]
+}
