@@ -163,6 +163,8 @@ function cleanDigest(raw: any, req: DigestRequest): DigestResponse {
 
 async function chatJson(env: AiEnv, system: string, user: string): Promise<unknown> {
   const base = (env.AI_BASE_URL || DEFAULT_BASE_URL).replace(/\/$/, '');
+  const model = env.AI_MODEL || DEFAULT_MODEL;
+  const reasoning = /gpt-oss|deepseek-r1|qwq/i.test(model);
   const ctrl = new AbortController();
   const timer = setTimeout(() => ctrl.abort(), 25_000);
   try {
@@ -171,9 +173,11 @@ async function chatJson(env: AiEnv, system: string, user: string): Promise<unkno
       signal: ctrl.signal,
       headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${env.AI_API_KEY}` },
       body: JSON.stringify({
-        model: env.AI_MODEL || DEFAULT_MODEL,
+        model,
         temperature: 0.3,
-        max_tokens: 1200,
+        // Reasoning models (e.g. gpt-oss) spend tokens thinking before they answer.
+        max_tokens: reasoning ? 4000 : 1200,
+        ...(reasoning ? { reasoning_effort: 'low' } : {}),
         response_format: { type: 'json_object' },
         messages: [
           { role: 'system', content: system },
