@@ -17,27 +17,21 @@ You will create 3 things and collect 3 values:
 
 ---
 
-## Step 1 — Push the code to GitHub
+## Step 1 — GitHub ✅ DONE
+
+The code is already pushed to **https://github.com/Swayanshu18/crystal-people-lite** (public, branch `main`).
+This is the **GitHub link** for the submission. Nothing to do here; start at Step 2.
+
+If you change any code later, push it with:
 
 ```powershell
 cd D:\crystal
-git init
 git add .
-git status
+git commit -m "Describe the change"
+git push
 ```
 
-**Check:** `git status` lists files to commit and does **not** list `node_modules`, `dist`, `.env` or `.env.local`.
-
-```powershell
-git commit -m "Crystal People (Lite): React + Supabase + AI review coach"
-gh repo create crystal-people-lite --public --source=. --remote=origin --push
-```
-
-(No `gh`? Create an empty public repo named `crystal-people-lite` on github.com, then run
-`git remote add origin https://github.com/<user>/crystal-people-lite.git`, `git branch -M main` and `git push -u origin main`.)
-
-**Check:** the repo page on GitHub shows `README.md`, `src/`, `api/`, `supabase/` and `docs/`.
-→ Save the URL. This is the **GitHub link** for the submission.
+Vercel redeploys automatically after every push once Step 5 is done.
 
 ---
 
@@ -108,7 +102,7 @@ Stop the server with `Ctrl+C`.
 
 **Option A: dashboard (easiest)**
 
-1. Go to https://vercel.com, sign in with GitHub, then **Add New → Project** and import `crystal-people-lite`.
+1. Go to https://vercel.com, sign in with GitHub, then **Add New → Project** and import `Swayanshu18/crystal-people-lite`.
 2. Framework preset: **Vite**. Leave build command, output directory and root directory at their defaults.
 3. Expand **Environment Variables** and add all five (same values as `.env.local`):
    `VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY`, `AI_API_KEY`, `AI_BASE_URL`, `AI_MODEL`
@@ -158,7 +152,7 @@ delete from public.reviews where review_month >= date_trunc('month', now())::dat
 | Item | What to send |
 |---|---|
 | Hosted tool link | the URL from Step 5 |
-| GitHub link | the repo URL from Step 1 |
+| GitHub link | https://github.com/Swayanshu18/crystal-people-lite |
 | One-page technical document | `docs/TECHNICAL.md` (open it on GitHub and print to PDF if they want a file) |
 | Short note (why AI, what next) | `docs/AI_NOTE.md` |
 | Login for reviewers | Manager **Ananya Sharma**; employees e.g. **Arjun Das**, **Vikram Singh**; password `crystal123` for all |
