@@ -167,7 +167,15 @@ export default function ReviewForm({ employee, manager, month, existing, history
         >
           ✦ {coach.status === 'loading' ? 'Checking…' : 'Check with AI coach'}
         </button>
-        {!aiEnabled && <span className="small muted">AI off: set AI_API_KEY to enable the coach.</span>}
+        {!aiEnabled ? (
+          <span className="small muted">AI off: set AI_API_KEY to enable the coach.</span>
+        ) : !complete || !comment.trim() ? (
+          <span className="small muted">
+            {!complete
+              ? `Select a score for ${DIMENSIONS.filter((d) => !scores[d]).map((d) => DIMENSION_LABELS[d]).join(', ')}${comment.trim() ? '' : ' and write a comment'} to use the coach.`
+              : 'Write a comment to use the coach.'}
+          </span>
+        ) : null}
         <div className="spacer" />
         <button className="btn btn-primary" onClick={submit} disabled={saving}>
           {saving ? 'Saving…' : existing ? 'Update review' : 'Submit review'}
